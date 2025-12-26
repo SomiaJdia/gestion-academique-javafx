@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="org.example.gestionacademiqueavance.examen.Controller.LoginController"
+           style="-fx-background-color: linear-gradient(to bottom, #0c85b5, #083d5c);">
+
+    <VBox alignment="TOP_CENTER" spacing="20" maxWidth="380" maxHeight="520"
+          style="-fx-background-color: linear-gradient(to bottom, rgba(80, 200, 230, 0.35), rgba(60, 180, 210, 0.25));
+                 -fx-background-radius: 30;
+                 -fx-border-color: rgba(255, 255, 255, 0.2);
+                 -fx-border-width: 1;
+                 -fx-border-radius: 30;
+                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 30, 0, 0, 10);">
+
+        <padding>
+            <Insets top="50" right="45" bottom="50" left="45"/>
+        </padding>
+
+        <!-- User Icon Circle avec double ombre -->
+        <StackPane>
+            <Circle radius="50"
+                    style="-fx-fill: #1a4d6f;
+                           -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 20, 0, 0, 8);"/>
+            <Label text="👤"
+                   style="-fx-text-fill: white;
+                          -fx-font-size: 35;"/>
+        </StackPane>
+
+        <!-- Member Login Title -->
+        <Label text="MEMBER LOGIN"
+               style="-fx-text-fill: rgba(255, 255, 255, 0.95);
+                      -fx-font-size: 16;
+                      -fx-letter-spacing: 4px;">
+            <font>
+                <Font name="Arial" size="16"/>
+            </font>
+            <VBox.margin>
+                <Insets top="0" bottom="20"/>
+            </VBox.margin>
+        </Label>
+
+        <!-- Email Field avec effet neomorphic -->
+        <VBox spacing="0">
+            <HBox alignment="CENTER_LEFT" spacing="12"
+                  style="-fx-background-color: rgba(255, 255, 255, 0.12);
+                         -fx-background-radius: 30;
+                         -fx-border-color: rgba(255, 255, 255, 0.35);
+                         -fx-border-radius: 30;
+                         -fx-border-width: 1.5;
+                         -fx-effect: innershadow(gaussian, rgba(0,0,0,0.2), 8, 0, 0, 3), dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 3);">
+                <padding>
+                    <Insets top="16" right="25" bottom="16" left="25"/>
+                </padding>
+
+                <Label text="✉"
+                       style="-fx-text-fill: rgba(255, 255, 255, 0.85);
+                              -fx-font-size: 18;"/>
+
+                <TextField fx:id="emailField"
+                           promptText="EMAIL ID"
+                           style="-fx-background-color: transparent;
+                                 -fx-text-fill: white;
+                                 -fx-prompt-text-fill: rgba(255, 255, 255, 0.5);
+                                 -fx-font-size: 12;
+                                 -fx-border-width: 0;
+                                 -fx-letter-spacing: 1px;">
+                    <font>
+                        <Font name="Arial" size="12"/>
+                    </font>
+                </TextField>
+            </HBox>
+            <VBox.margin>
+                <Insets top="10"/>
+            </VBox.margin>
+        </VBox>
+
+        <!-- Password Field avec effet neomorphic -->
+        <VBox spacing="0">
+            <HBox alignment="CENTER_LEFT" spacing="12"
+                  style="-fx-background-color: rgba(255, 255, 255, 0.12);
+                         -fx-background-radius: 30;
+                         -fx-border-color: rgba(255, 255, 255, 0.35);
+                         -fx-border-radius: 30;
+                         -fx-border-width: 1.5;
+                         -fx-effect: innershadow(gaussian, rgba(0,0,0,0.2), 8, 0, 0, 3), dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 3);">
+                <padding>
+                    <Insets top="16" right="25" bottom="16" left="25"/>
+                </padding>
+
+                <Label text="🔒"
+                       style="-fx-text-fill: rgba(255, 255, 255, 0.85);
+                              -fx-font-size: 18;"/>
+
+                <PasswordField fx:id="passwordField"
+                               promptText="PASSWORD"
+                               style="-fx-background-color: transparent;
+                                     -fx-text-fill: white;
+                                     -fx-prompt-text-fill: rgba(255, 255, 255, 0.5);
+                                     -fx-font-size: 12;
+                                     -fx-border-width: 0;
+                                     -fx-letter-spacing: 1px;">
+                    <font>
+                        <Font name="Arial" size="12"/>
+                    </font>
+                </PasswordField>
+            </HBox>
+            <VBox.margin>
+                <Insets top="5"/>
+            </VBox.margin>
+        </VBox>
+
+        <!-- Remember Me and Forgot Password -->
+        <HBox alignment="CENTER_LEFT" spacing="0">
+            <CheckBox fx:id="rememberMeCheckbox"
+                      text="REMEMBER ME"
+                      selected="true"
+                      style="-fx-text-fill: rgba(255, 255, 255, 0.85);
+                            -fx-font-size: 10;">
+                <font>
+                    <Font size="10"/>
+                </font>
+            </CheckBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Hyperlink text="FORGET PASSWORD?"
+                       style="-fx-text-fill: rgba(255, 255, 255, 0.9);
+                             -fx-font-size: 10;
+                             -fx-font-weight: bold;
+                             -fx-border-width: 0;
+                             -fx-padding: 0;
+                             -fx-underline: false;">
+                <font>
+                    <Font name="System Bold" size="10"/>
+                </font>
+            </Hyperlink>
+            <VBox.margin>
+                <Insets top="5" bottom="15"/>
+            </VBox.margin>
+        </HBox>
+
+        <!-- Login Button avec effet profond -->
+        <Button fx:id="loginButton"
+                text="LOGIN"
+                defaultButton="true"
+                prefWidth="250"
+                prefHeight="50"
+                style="-fx-background-color: #154d6e;
+                       -fx-text-fill: rgba(255, 255, 255, 0.9);
+                       -fx-font-size: 13;
+                       -fx-font-weight: bold;
+                       -fx-background-radius: 25;
+                       -fx-cursor: hand;
+                       -fx-letter-spacing: 2px;
+                       -fx-effect: innershadow(gaussian, rgba(0,0,0,0.4), 8, 0, 0, 3), dropshadow(gaussian, rgba(0,0,0,0.6), 25, 0, 0, 10);">
+            <font>
+                <Font name="Arial Bold" size="13"/>
+            </font>
+            <VBox.margin>
+                <Insets top="10"/>
+            </VBox.margin>
+        </Button>
+
+    </VBox>
+
+</StackPane>

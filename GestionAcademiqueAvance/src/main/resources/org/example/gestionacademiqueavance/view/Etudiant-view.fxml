@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.gestionacademiqueavance.examen.Controller.EtudiantController"
+            style="-fx-background-color: linear-gradient(to bottom, #1e88a8, #1a7a96);">
+
+    <!-- En-tête -->
+    <top>
+        <VBox alignment="CENTER" style="-fx-background-color: transparent;">
+            <padding>
+                <Insets top="30" bottom="30"/>
+            </padding>
+            <Label text="GESTION DES ÉTUDIANTS"
+                   style="-fx-text-fill: white; -fx-font-size: 28px; -fx-font-weight: bold;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="20" style="-fx-background-color: transparent;">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <!-- Formulaire à gauche -->
+            <VBox spacing="15" prefWidth="380"
+                  style="-fx-background-color: rgba(255, 255, 255, 0.15);
+                         -fx-background-radius: 15;
+                         -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 5);">
+                <padding>
+                    <Insets top="25" right="25" bottom="25" left="25"/>
+                </padding>
+
+                <!-- Titre du formulaire -->
+                <Label text="Ajouter / Modifier Étudiant"
+                       style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;">
+                    <VBox.margin>
+                        <Insets bottom="10"/>
+                    </VBox.margin>
+                </Label>
+
+                <Separator style="-fx-background-color: rgba(255,255,255,0.3);"/>
+
+                <!-- Matricule -->
+                <VBox spacing="5">
+                    <Label text="Matricule" style="-fx-text-fill: white; -fx-font-size: 12px;"/>
+                    <TextField fx:id="matriculeField" promptText="Ex: ET2024001"
+                               style="-fx-background-color: rgba(255,255,255,0.2);
+                                      -fx-text-fill: white;
+                                      -fx-prompt-text-fill: rgba(255,255,255,0.5);
+                                      -fx-background-radius: 8;
+                                      -fx-border-color: rgba(255,255,255,0.3);
+                                      -fx-border-radius: 8;
+                                      -fx-font-size: 13px;">
+                        <padding>
+                            <Insets top="10" right="15" bottom="10" left="15"/>
+                        </padding>
+                    </TextField>
+                </VBox>
+
+                <!-- Nom -->
+                <VBox spacing="5">
+                    <Label text="Nom" style="-fx-text-fill: white; -fx-font-size: 12px;"/>
+                    <TextField fx:id="nomField" promptText="Ex: ALAMI"
+                               style="-fx-background-color: rgba(255,255,255,0.2);
+                                      -fx-text-fill: white;
+                                      -fx-prompt-text-fill: rgba(255,255,255,0.5);
+                                      -fx-background-radius: 8;
+                                      -fx-border-color: rgba(255,255,255,0.3);
+                                      -fx-border-radius: 8;
+                                      -fx-font-size: 13px;">
+                        <padding>
+                            <Insets top="10" right="15" bottom="10" left="15"/>
+                        </padding>
+                    </TextField>
+                </VBox>
+
+                <!-- Prénom -->
+                <VBox spacing="5">
+                    <Label text="Prénom" style="-fx-text-fill: white; -fx-font-size: 12px;"/>
+                    <TextField fx:id="prenomField" promptText="Ex: Ahmed"
+                               style="-fx-background-color: rgba(255,255,255,0.2);
+                                      -fx-text-fill: white;
+                                      -fx-prompt-text-fill: rgba(255,255,255,0.5);
+                                      -fx-background-radius: 8;
+                                      -fx-border-color: rgba(255,255,255,0.3);
+                                      -fx-border-radius: 8;
+                                      -fx-font-size: 13px;">
+                        <padding>
+                            <Insets top="10" right="15" bottom="10" left="15"/>
+                        </padding>
+                    </TextField>
+                </VBox>
+
+                <!-- Email -->
+                <VBox spacing="5">
+                    <Label text="Email" style="-fx-text-fill: white; -fx-font-size: 12px;"/>
+                    <TextField fx:id="emailField" promptText="Ex: ahmed.alami@example.com"
+                               style="-fx-background-color: rgba(255,255,255,0.2);
+                                      -fx-text-fill: white;
+                                      -fx-prompt-text-fill: rgba(255,255,255,0.5);
+                                      -fx-background-radius: 8;
+                                      -fx-border-color: rgba(255,255,255,0.3);
+                                      -fx-border-radius: 8;
+                                      -fx-font-size: 13px;">
+                        <padding>
+                            <Insets top="10" right="15" bottom="10" left="15"/>
+                        </padding>
+                    </TextField>
+                </VBox>
+
+                <!-- Filière -->
+                <VBox spacing="5">
+                    <Label text="Filière" style="-fx-text-fill: white; -fx-font-size: 12px;"/>
+                    <ComboBox fx:id="filiereComboBox" promptText="Sélectionner une filière"
+                              maxWidth="Infinity"
+                              style="-fx-background-color: rgba(255,255,255,0.2);
+                                     -fx-border-color: rgba(255,255,255,0.3);
+                                     -fx-border-radius: 8;
+                                     -fx-background-radius: 8;">
+                        <padding>
+                            <Insets top="8" right="15" bottom="8" left="15"/>
+                        </padding>
+                    </ComboBox>
+                </VBox>
+
+                <Separator style="-fx-background-color: rgba(255,255,255,0.3);">
+                    <VBox.margin>
+                        <Insets top="10" bottom="10"/>
+                    </VBox.margin>
+                </Separator>
+
+                <!-- Boutons -->
+                <HBox spacing="15" alignment="CENTER">
+                    <Button fx:id="enregistrerBtn" text="ENREGISTRER"
+                            onAction="#handleEnregistrer"
+                            style="-fx-background-color: rgba(46, 125, 147, 0.8);
+                                   -fx-text-fill: white;
+                                   -fx-font-size: 13px;
+                                   -fx-font-weight: bold;
+                                   -fx-background-radius: 20;
+                                   -fx-cursor: hand;
+                                   -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0, 0, 2);">
+                        <padding>
+                            <Insets top="12" right="25" bottom="12" left="25"/>
+                        </padding>
+                    </Button>
+
+                    <Button fx:id="annulerBtn" text="ANNULER"
+                            onAction="#handleAnnuler"
+                            style="-fx-background-color: rgba(255,255,255,0.2);
+                                   -fx-text-fill: white;
+                                   -fx-font-size: 13px;
+                                   -fx-font-weight: bold;
+                                   -fx-background-radius: 20;
+                                   -fx-cursor: hand;
+                                   -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0, 0, 2);">
+                        <padding>
+                            <Insets top="12" right="25" bottom="12" left="25"/>
+                        </padding>
+                    </Button>
+                </HBox>
+            </VBox>
+
+            <!-- Liste des étudiants à droite -->
+            <VBox spacing="15" HBox.hgrow="ALWAYS"
+                  style="-fx-background-color: rgba(255, 255, 255, 0.15);
+                         -fx-background-radius: 15;
+                         -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 5);">
+                <padding>
+                    <Insets top="25" right="25" bottom="25" left="25"/>
+                </padding>
+
+                <!-- En-tête avec recherche -->
+                <HBox spacing="15" alignment="CENTER_LEFT">
+                    <Label text="Liste des Étudiants"
+                           style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;"
+                           HBox.hgrow="ALWAYS"/>
+
+                    <TextField fx:id="rechercheField" promptText="Rechercher..."
+                               prefWidth="250"
+                               style="-fx-background-color: rgba(255,255,255,0.25);
+                                      -fx-text-fill: white;
+                                      -fx-prompt-text-fill: rgba(255,255,255,0.6);
+                                      -fx-background-radius: 20;
+                                      -fx-border-color: transparent;
+                                      -fx-border-radius: 20;">
+                        <padding>
+                            <Insets top="8" right="15" bottom="8" left="15"/>
+                        </padding>
+                    </TextField>
+                </HBox>
+
+                <Separator style="-fx-background-color: rgba(255,255,255,0.3);"/>
+
+                <!-- TableView -->
+                <TableView fx:id="etudiantsTable" VBox.vgrow="ALWAYS"
+                           style="-fx-background-color: #FFFFFF;
+                  -fx-background-radius: 10;
+                  -fx-table-cell-border-color: #E0E0E0;
+                  -fx-control-inner-background: #FFFFFF;">
+                    <columns>
+                        <TableColumn fx:id="matriculeCol" text="Matricule" prefWidth="120"/>
+                        <TableColumn fx:id="nomCol" text="Nom" prefWidth="150"/>
+                        <TableColumn fx:id="prenomCol" text="Prénom" prefWidth="150"/>
+                        <TableColumn fx:id="emailCol" text="Email" prefWidth="200"/>
+                        <TableColumn fx:id="filiereCol" text="Filière" prefWidth="150"/>
+                        <TableColumn fx:id="actionsCol" text="Actions" prefWidth="120"/>
+                    </columns>
+                </TableView>
+
+                <!-- Total -->
+                <Label fx:id="totalLabel" text="Total: 0 étudiants"
+                       style="-fx-text-fill: white; -fx-font-size: 13px;"/>
+            </VBox>
+        </HBox>
+    </center>
+
+    <!-- Pied de page -->
+    <bottom>
+        <HBox alignment="CENTER">
+            <padding>
+                <Insets top="15" bottom="15"/>
+            </padding>
+            <Button text="← Retour au Menu"
+                    onAction="#handleRetourMenu"
+                    style="-fx-background-color: rgba(255,255,255,0.2);
+                           -fx-text-fill: white;
+                           -fx-font-size: 13px;
+                           -fx-background-radius: 20;
+                           -fx-cursor: hand;
+                           -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0, 0, 2);">
+                <padding>
+                    <Insets top="10" right="20" bottom="10" left="20"/>
+                </padding>
+            </Button>
+        </HBox>
+    </bottom>
+</BorderPane>

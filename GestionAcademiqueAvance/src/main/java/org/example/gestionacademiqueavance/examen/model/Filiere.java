@@ -1,0 +1,61 @@
+package org.example.gestionacademiqueavance.examen.model;
+
+public class Filiere {
+    private int id;
+    private String code;
+    private String nom;
+    private String description;
+
+    //for update and delete
+    public Filiere(int id, String code, String nom, String description) {
+        this.id = id;
+        this.code = code;
+        this.nom = nom;
+        this.description = description;
+    }
+    //for create
+
+
+    public Filiere(String code, String nom, String description) {
+        this.code = code;
+        this.nom = nom;
+        this.description = description;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public String getCode() {
+        return code;
+    }
+
+    public void setCode(String code) {
+        this.code = code;
+    }
+
+    public String getNom() {
+        return nom;
+    }
+
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    @Override
+    public String toString() {
+        return "filiere id"+id+" code "+code+" nom"+nom+" description"+description;
+    }
+}

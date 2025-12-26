@@ -1,0 +1,299 @@
+/* Fichier styles.css - À placer dans resources */
+
+/* IMPORTANT: Supprimer tous les styles de sélection par défaut */
+.table-view {
+    -fx-selection-bar: #1e88a8;
+    -fx-selection-bar-non-focused: #1e88a8;
+}
+
+/* Ligne sélectionnée - STYLE PRINCIPAL */
+.table-view .table-row-cell:selected {
+    -fx-background-color: #1e88a8 !important;
+    -fx-background: #1e88a8 !important;
+    -fx-background-insets: 0 !important;
+    -fx-border-color: transparent !important;
+}
+
+/* Toutes les cellules d'une ligne sélectionnée */
+.table-view .table-row-cell:selected .table-cell {
+    -fx-background-color: #1e88a8 !important;
+    -fx-background: #1e88a8 !important;
+    -fx-text-fill: white !important;
+    -fx-border-color: transparent !important;
+}
+
+/* Ligne sélectionnée avec focus */
+.table-view:focused .table-row-cell:selected {
+    -fx-background-color: #1a7a96 !important;
+    -fx-background: #1a7a96 !important;
+    -fx-background-insets: 0 !important;
+}
+
+.table-view:focused .table-row-cell:selected .table-cell {
+    -fx-background-color: #1a7a96 !important;
+    -fx-background: #1a7a96 !important;
+    -fx-text-fill: white !important;
+}
+
+/* Ligne au survol (hover) */
+.table-view .table-row-cell:hover {
+    -fx-background-color: rgba(30, 136, 168, 0.2) !important;
+    -fx-cursor: hand;
+}
+
+.table-view .table-row-cell:hover .table-cell {
+    -fx-background-color: rgba(30, 136, 168, 0.2) !important;
+}
+
+/* Supprimer le focus individuel des cellules */
+.table-view .table-cell:focused {
+    -fx-border-color: transparent !important;
+    -fx-background-color: transparent;
+}
+
+.table-view .table-row-cell:selected .table-cell:focused {
+    -fx-background-color: transparent !important;
+    -fx-border-color: transparent !important;
+}
+
+/* Style de la ligne sélectionnée même quand la table n'a pas le focus */
+.table-view .table-row-cell:filled:selected {
+    -fx-background-color: #1e88a8 !important;
+    -fx-background: #1e88a8 !important;
+}
+
+.table-view .table-row-cell:filled:selected .table-cell {
+    -fx-background-color: #1e88a8 !important;
+    -fx-text-fill: white !important;
+}
+
+/* Enlever la bordure bleue par défaut */
+.table-view:focused .table-row-cell:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent !important;
+}
+
+/* Style pour les colonnes */
+.table-view .table-column {
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* En-têtes de colonnes */
+.table-view .column-header {
+    -fx-background-color: #f5f5f5;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: #333333;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f5f5f5;
+}
+
+/* Cellules normales */
+.table-view .table-cell {
+    -fx-padding: 8px;
+    -fx-border-color: #E0E0E0;
+    -fx-font-size: 12px;
+}
+
+/* Lignes alternées */
+.table-view .table-row-cell:odd {
+    -fx-background-color: #FFFFFF;
+}
+
+.table-view .table-row-cell:even {
+    -fx-background-color: #F9F9F9;
+}
+
+/* Boutons dans la colonne Actions */
+.table-row-cell:selected .button {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-text-fill: white;
+}
+
+/* Dashboard styles - fond bleu ciel moderne */
+.dashboard-root {
+    -fx-background-color: #E6F7FF; /* bleu ciel pâle */
+    -fx-font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Background for all content pages inside dashboard center */
+.page-root {
+    -fx-background-color: #E6F7FF; /* même bleu ciel */
+    -fx-padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: rgba(8, 36, 63, 0.85); /* sombre translucide */
+    -fx-padding: 12px;
+    -fx-pref-width: 240px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 12, 0, 0, 4);
+}
+
+.sidebar .sidebar-header {
+    -fx-padding: 8 12 16 12;
+}
+
+/* Augmenter la taille du texte des boutons de la sidebar */
+.sidebar .sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 12 16;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-font-size: 14px; /* augmenté */
+}
+
+/* Style particulier pour le bouton 'Tableau de bord' */
+.sidebar .sidebar-button#btnDashboard {
+    -fx-font-weight: 700;
+    -fx-background-color: rgba(255,255,255,0.06);
+}
+
+.sidebar .sidebar-button:hover {
+    -fx-background-color: rgba(255,255,255,0.06);
+    -fx-translate-x: 4px;
+}
+
+.btn-logout {
+    -fx-background-color: linear-gradient(#ffffff, #f0fbff);
+    -fx-text-fill: #053763;
+    -fx-background-radius: 20px;
+    -fx-padding: 8 14;
+    -fx-font-weight: 600;
+}
+
+.btn-logout-small {
+    -fx-background-color: rgba(255,255,255,0.9);
+    -fx-text-fill: #023E8A;
+    -fx-background-radius: 14px;
+    -fx-padding: 6 10;
+}
+
+.topbar {
+    -fx-background-color: transparent;
+    -fx-padding: 10 20;
+}
+
+.page-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #023E8A;
+}
+
+.cards-grid {
+    -fx-hgap: 16px;
+    -fx-vgap: 16px;
+}
+
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-padding: 14px;
+    -fx-effect: dropshadow(gaussian, rgba(2, 46, 91, 0.08), 10, 0, 0, 4);
+    -fx-min-width: 220px;
+    -fx-min-height: 100px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.card:hover {
+    -fx-translate-y: -6px;
+    -fx-effect: dropshadow(gaussian, rgba(2, 46, 91, 0.14), 18, 0, 0, 6);
+}
+
+.card-title {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6B7680;
+}
+
+.card-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #012A4A;
+}
+
+.table-modern {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.table-modern .column-header-background {
+    -fx-background-color: rgba(255,255,255,0.8);
+}
+
+.table-modern .table-row-cell:hover {
+    -fx-background-color: rgba(1, 42, 74, 0.04);
+}
+
+/* Panels réutilisables pour formulaires et cartes */
+.panel {
+    -fx-background-color: rgba(255,255,255,0.12);
+    -fx-background-radius: 14px;
+    -fx-padding: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 12, 0, 0, 6);
+}
+
+/* Formulaire principal (plus sombre légèrement) */
+.form-panel {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-border-radius: 12px;
+    -fx-background-insets: 0;
+}
+
+/* Inputs dans les panels de formulaire : fond blanc, coins arrondis, texte foncé */
+.form-panel .text-field, .form-panel .text-area, .form-panel .combo-box, .form-panel .password-field {
+    -fx-background-color: white;
+    -fx-control-inner-background: white;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-padding: 8px 12px;
+    -fx-text-fill: #012A4A;
+}
+
+.form-panel .text-field:focused, .form-panel .text-area:focused, .form-panel .combo-box:focused {
+    -fx-border-color: rgba(1, 42, 74, 0.12);
+    -fx-effect: dropshadow(gaussian, rgba(1,42,74,0.06), 6, 0, 0, 3);
+}
+
+/* Carte contenant la table: fond blanc légèrement opaque et coins arrondis */
+.table-card {
+    -fx-background-color: #FFFFFF; /* blanc pur */
+    -fx-background-radius: 12px;
+    -fx-padding: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 12, 0, 0, 6);
+}
+
+.table-card .table-view {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+}
+
+.table-card .table-row-cell:odd {
+    -fx-background-color: #FFFFFF;
+}
+.table-card .table-row-cell:even {
+    -fx-background-color: #FAFBFC;
+}
+
+/* Texte dans table-card */
+.table-card .table-cell {
+    -fx-text-fill: #0b2940;
+}
+
+/* Ajuster l'en-tête de table pour être visible sur fond clair */
+.table-card .column-header, .table-card .column-header-background {
+    -fx-background-color: transparent;
+    -fx-text-fill: #012A4A;
+}
+
+/* Responsive min tweaks */
+@media screen and (max-width: 900px) {
+    .sidebar { -fx-pref-width: 72px; }
+    .card { -fx-min-width: 160px; }
+}
+
